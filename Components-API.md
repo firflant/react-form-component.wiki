@@ -50,7 +50,7 @@ A single checkbox that operates on a boolean value.
 
 ### Checkboxes
 
-A list of checkboxes where user can pick many options.
+A list of checkboxes, where user can pick many options.
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -102,6 +102,7 @@ A standard input field. Can be one of following types: `text`, `name`, `email`,
 |--------------|---------------|-----------------------------------------------|
 | name         | *string*      | Field identifier unique for a form.           |
 | label        | *string*      | Field label.                                  |
+| type         | *string*      | One of types from above. `text` by default.   |
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
@@ -131,7 +132,7 @@ create a multivalue field group.
 
 ### MultiSelect
 
-A multiple select input.
+A multiple select dropdown.
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -149,10 +150,92 @@ A multiple select input.
 
 ### Radio
 
+A list of options, where user can pick only one.
+
+| Prop         | Type       | Description                                      |
+|--------------|------------|--------------------------------------------------|
+| name         | *string*   | Field identifier unique for a form.              |
+| label        | *string*   | Field label.                                     |
+| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| initialValue | *array*    | Default value of a field.                        |
+| initialHelp  | *string*   | Text displayed under a field.                    |
+| inlineLabel  | *bool*     | Move label from top to left.                     |
+| small        | *bool*     | Makes radio text smaller.                        |
+| inline       | *bool*     | Displays all options in one line.                |
+| disabled     | *bool*     | Displays a field as disabled.                    |
+
 ### Select
+
+A select dropdown, where user can pick only one option.
+
+| Prop         | Type       | Description                                      |
+|--------------|------------|--------------------------------------------------|
+| name         | *string*   | Field identifier unique for a form.              |
+| label        | *string*   | Field label.                                     |
+| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| initialValue | *array*    | Default value of a field.                        |
+| initialHelp  | *string*   | Text displayed under a field.                    |
+| inlineLabel  | *bool*     | Move label from top to left.                     |
+| small        | *bool*     | Makes radio text smaller.                        |
+| inline       | *bool*     | Displays all options in one line.                |
+| disabled     | *bool*     | Displays a field as disabled.                    |
 
 ### Slider
 
+A range input where user chooses a value by moving a dot on a trail.
+
+| Prop         | Type       | Description                                      |
+|--------------|------------|--------------------------------------------------|
+| name         | *string*   | Field identifier unique for a form.              |
+| label        | *string*   | Field label.                                     |
+| min          | *number*   | Minimal value.                                   |
+| max          | *number*   | Maximal value.                                   |
+| step         | *number*   | Interval between available values.               |
+| unit         | *string*   | Displayed unit.                                  |
+| initialValue | *array*    | Default value of a field.                        |
+| initialHelp  | *string*   | Text displayed under a field.                    |
+| inlineLabel  | *bool*     | Move label from top to left.                     |
+| disabled     | *bool*     | Displays a field as disabled.                    |
+
 ### Switch
 
+A single switcher that can be a visual alternative for checkbox. Operates on a
+boolean value.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| text         | *string*      | Text for a switch.                            |
+| initialValue | *bool/string* | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| small        | *bool*        | Makes switch text smaller.                    |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
 ### TextArea
+
+Multiple rows input for entering longer paragraphs of text.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| rows         | *number*      | Initial amount of rows.                       |
+| placeholder  | *string*      | Displayed when value is empty.                |
+| initialValue | *array*       | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| narrow       | *bool*        | Decreases input width                         |
+| large        | *bool*        | Increases input height                        |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
+
+## Various
+
+### FormButton
+
+### FormActions
+
+### FormRow
