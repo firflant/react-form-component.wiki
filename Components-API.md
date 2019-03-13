@@ -1,0 +1,158 @@
+* [Form](#Form)
+* [Inputs](#Inputs)
+  * [Checkbox](#Checkbox)
+  * [Checkboxes](#Checkboxes)
+  * [Checkimages](#Checkimages)
+  * [ImageUpload](#ImageUpload)
+  * [Input](#Input)
+  * [MultiFormInput](#MultiFormInput)
+  * [MultiSelect](#MultiSelect)
+  * [Radio](#Radio)
+  * [Select](#Select)
+  * [Slider](#Slider)
+  * [Switch](#Switch)
+  * [TextArea](#TextArea)
+* [Various](#Various)
+  * [FormButton](#FormButton)
+  * [FormActions](#FormActions)
+  * [FormRow](#FormRow)
+
+
+## Form
+
+Initiates a form context and stores whole form state. You cannot use any form
+components outside of it.
+
+| Prop             | Type          | Description                                |
+|------------------|---------------|--------------------------------------------|
+| fields           | *array*       | Names of all fields prescribed for a form. |
+| required         | *array*       | Names of fields that should be required.   |
+| allRequired      | *bool*        | Sets all fields as required.               |
+| callbackOnChange | *function*    | Submits a form on each change.             |
+
+
+## Inputs
+
+### Checkbox
+
+A single checkbox that operates on a boolean value.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| text         | *string*      | Text for checkbox.                            |
+| initialValue | *bool/string* | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| small        | *bool*        | Makes checkbox text smaller.                  |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
+### Checkboxes
+
+A list of checkboxes where user can pick many options.
+
+| Prop         | Type       | Description                                      |
+|--------------|------------|--------------------------------------------------|
+| name         | *string*   | Field identifier unique for a form.              |
+| label        | *string*   | Field label.                                     |
+| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| initialValue | *array*    | Default value of a field.                        |
+| initialHelp  | *string*   | Text displayed under a field.                    |
+| inlineLabel  | *bool*     | Move label from top to left.                     |
+| small        | *bool*     | Makes checkbox text smaller.                     |
+| inline       | *bool*     | Displays all options in one line.                |
+| disabled     | *bool*     | Displays a field as disabled.                    |
+
+### Checkimages
+
+A list of selectable options, where each one is represented by an image and text.
+
+| Prop         | Type       | Description                                      |
+|--------------|------------|--------------------------------------------------|
+| name         | *string*   | Field identifier unique for a form.              |
+| label        | *string*   | Field label.                                     |
+| options      | *array*    | Avaliable options: `{ image, label, value }`     |
+| initialValue | *array*    | Default value of a field.                        |
+| initialHelp  | *string*   | Text displayed under a field.                    |
+| inlineLabel  | *bool*     | Move label from top to left.                     |
+| disabled     | *bool*     | Displays a field as disabled.                    |
+
+### ImageUpload
+
+Widget for a single image upload. Displays current image as a thumbnail.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| placeholder  | *string*      | Replaces the word *image* in labels           |
+| initialValue | *array*       | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
+### Input
+
+A standard input field. Can be one of following types: `text`, `name`, `email`,
+`password`, `url`, `tel`, `number`, `search`, `file`, `date`, `datetime-local`,
+`month`, `week`, `time`, `postcode`.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| placeholder  | *string*      | Displayed when value is empty.                |
+| initialValue | *array*       | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| narrow       | *bool*        | Decreases input width                         |
+| large        | *bool*        | Increases input height                        |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
+### MultiFormInput
+
+Makes possible to build a nested form structure. Put form into another form to
+create a multivalue field group.
+
+| Prop               | Type          | Description                             |
+|--------------------|---------------|-----------------------------------------|
+| name               | *string*      | Field identifier unique for a form.     |
+| label              | *string*      | Field label.                            |
+| placeholder        | *string*      | Displayed when value is empty.          |
+| initialValue       | *array*       | Default value of a field.               |
+| initialHelp        | *string*      | Text displayed under a field.           |
+| form               | *object*      | Another form component.                 |
+| moreLabel          | *string*      | Custom label for *add more* button.     |
+| moreComponent      | *elementType* | Custom component to be used as a button.|
+| moreComponentProps | *object*      | Props for custom component.             |
+| inlineLabel        | *bool*        | Move label from top to left.            |
+
+### MultiSelect
+
+A multiple select input.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| name         | *string*      | Field identifier unique for a form.           |
+| label        | *string*      | Field label.                                  |
+| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| placeholder  | *string*      | Displayed when value is empty.                |
+| initialValue | *array*       | Default value of a field.                     |
+| initialHelp  | *string*      | Text displayed under a field.                 |
+| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| inlineLabel  | *bool*        | Move label from top to left.                  |
+| narrow       | *bool*        | Decreases input width                         |
+| large        | *bool*        | Increases input height                        |
+| disabled     | *bool*        | Displays a field as disabled.                 |
+
+### Radio
+
+### Select
+
+### Slider
+
+### Switch
+
+### TextArea
