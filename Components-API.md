@@ -236,6 +236,20 @@ Multiple rows input for entering longer paragraphs of text.
 
 ### FormButton
 
+A button to submit current form state.
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| callback     | *string*      | Callback function to submit a form            |
+| component    | *elementType* | Custom component to be used as a button.      |
+| loading      | *bool*        | Puts button into loading state.               |
+| reset        | *bool*        | Resets all form values after submit.          |
+
 ### FormActions
 
+A wrapper for form action buttons that puts them in one line and set additional
+whitespace.
+
 ### FormRow
+
+A wrapper to put few form items in one line.
