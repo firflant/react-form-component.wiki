@@ -106,7 +106,7 @@ A standard input field. Can be one of following types: `text`, `name`, `email`,
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
-| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | narrow       | *bool*        | Decreases input width                         |
 | large        | *bool*        | Increases input height                        |
@@ -121,7 +121,6 @@ create a multivalue field group.
 |--------------------|---------------|-----------------------------------------|
 | name               | *string*      | Field identifier unique for a form.     |
 | label              | *string*      | Field label.                            |
-| placeholder        | *string*      | Displayed when value is empty.          |
 | initialValue       | *array*       | Default value of a field.               |
 | initialHelp        | *string*      | Text displayed under a field.           |
 | form               | *elementType* | Another form component.                 |
