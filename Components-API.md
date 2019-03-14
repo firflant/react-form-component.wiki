@@ -124,7 +124,7 @@ create a multivalue field group.
 | placeholder        | *string*      | Displayed when value is empty.          |
 | initialValue       | *array*       | Default value of a field.               |
 | initialHelp        | *string*      | Text displayed under a field.           |
-| form               | *object*      | Another form component.                 |
+| form               | *elementType* | Another form component.                 |
 | moreLabel          | *string*      | Custom label for *add more* button.     |
 | moreComponent      | *elementType* | Custom component to be used as a button.|
 | moreComponentProps | *object*      | Props for custom component.             |
