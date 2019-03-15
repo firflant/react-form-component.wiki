@@ -37,5 +37,17 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     md: '1000px',
     lg: '1400px',
   },
+  textLabels: {
+    formInvalid: 'Form contains errors. Check all fields.',
+    requiredField: 'This field is required.',
+    min5Chars: 'This field should have at least 5 characters.',
+    passwordInvalid: 'Password should be at least 6 characters long.',
+    emailInvalid: 'This is not a valid email address.',
+    urlInvalid: 'This is not a valid URL.',
+    phoneInvalid: 'This is not a valid phone number.',
+    postCodeInvalid: 'This is not a valid postal code.',
+    longTextInvalid: 'Text should be longer than 15 characters.',
+    jsonInvalid: 'Enter a valid JSON.',
+  },
 }
 ```
