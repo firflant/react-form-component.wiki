@@ -106,6 +106,7 @@ A standard input field. Can be one of following types: `text`, `name`, `email`,
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
+| min          | *number*      | Minimum characters.                           |
 | addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | narrow       | *bool*        | Decreases input width                         |
@@ -141,7 +142,7 @@ A multiple select dropdown.
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
-| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | narrow       | *bool*        | Decreases input width                         |
 | large        | *bool*        | Increases input height                        |
@@ -224,7 +225,8 @@ Multiple rows input for entering longer paragraphs of text.
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
-| addon        | *string/node* | Decorates a field with a symbol, unit etc.    |
+| addon        | *node*        | Decorates a field with a symbol, unit etc.    |
+| min          | *number*      | Minimum characters.                           |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | narrow       | *bool*        | Decreases input width                         |
 | large        | *bool*        | Increases input height                        |
