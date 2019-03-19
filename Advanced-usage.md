@@ -5,3 +5,7 @@ Coming soon - a registration form example.
 ## Using custom components as a buttons
 
 Coming soon.
+
+## Uploading files to Amazon S3.
+
+Coming soon.
