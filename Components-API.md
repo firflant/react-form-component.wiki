@@ -13,6 +13,7 @@
   * [Switch](#Switch)
   * [TextArea](#TextArea)
 * [Various](#Various)
+  * [FormThemeProvider](#FormThemeProvider)
   * [FormButton](#FormButton)
   * [FormActions](#FormActions)
   * [FormRow](#FormRow)
@@ -234,6 +235,15 @@ Multiple rows input for entering longer paragraphs of text.
 
 
 ## Various
+
+### FormThemeProvider
+
+A wrapper to entire app that provides default theme context, that can be overridden with custom values. See [Theming](https://github.com/frontcraft/react-standalone-form/wiki/Theming).
+
+
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| theme        | *object*      | Overrides for default theme                   |
 
 ### FormButton
 
