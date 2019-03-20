@@ -38,6 +38,8 @@ components outside of it.
 
 A single checkbox that operates on a boolean value.
 
+[View demo](https://codesandbox.io/s/lllynl7kyq)
+
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | name         | *string*      | Field identifier unique for a form.           |
@@ -52,6 +54,8 @@ A single checkbox that operates on a boolean value.
 ### Checkboxes
 
 A list of checkboxes, where user can pick many options.
+
+[View demo](https://codesandbox.io/s/lllynl7kyq)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -95,9 +99,11 @@ Widget for a single image upload. Displays current image as a thumbnail.
 
 ### Input
 
-A standard input field. Can be one of following types: `text`, `name`, `email`,
+A standard input field. Can be one of following types: `text`, `email`,
 `password`, `url`, `tel`, `number`, `search`, `file`, `date`, `datetime-local`,
 `month`, `week`, `time`, `postcode`.
+
+[View demo](https://codesandbox.io/s/y7qpq8rj4v)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
