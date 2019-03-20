@@ -1,3 +1,7 @@
+## Different layout features
+
+Coming soon.
+
 ## Handling asynchronous calls
 
 Coming soon - a registration form example.
