@@ -1,4 +1,6 @@
-React-standalone-form has its own default theme provided by `FormThemeProvider`. Any parameter in a theme can be overridden by custom value. See _Default theme structure_ for a reference. To customize your own, pass `theme` prop to theme provider. 
+### Theme configuration
+
+React-standalone-form has its own default theme provided by `FormThemeProvider`. You must wrap your entire app, or at least part where you plan to use forms to let them work. Any parameter in a theme can be overridden by a custom value. Check _Default theme structure_ to see available parameters. To customize your own theme, pass an  object to `theme` prop like on example.
 
 #### Example. Change primary color and input height:
 ```
@@ -50,3 +52,52 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
   },
 }
 ```
+
+## Custom component as a button
+
+Common elements in forms are buttons. This package focuses on forms, but provides you a default styled button that corresponds to global theme. However, you may like to use your own `Button` component that appears in other places of the app.
+
+There are two components in react-standalone-form where button element is used. Let's discuss them on examples below. 
+
+
+### Custom submit button
+
+If you want to use equivalent of following example as a submit button
+
+```
+<MyButton variant='primary' size='large'>Submit</MyButton>
+```
+
+the code will go like this:
+
+```
+<FormButton
+  component={MyButton}
+  variant='primary'
+  size='large'
+  callback={fields => console.log(fields)}
+>Submit</FormButton>
+```
+You can pass here any props that are required to style MyButton correctly.
+
+### Custom "Add more" button in MultiFormInput
+
+Similar approach is introduced for "Add more" button in `MultiFormInput`, but you need to use different method to pass props and button label.
+
+The equivalent of
+
+```
+<MyButton variant='light' size='small'>Add another job</MyButton>
+```
+
+will work as this: 
+
+```
+<MultiFormInput
+  name='career'
+  label='My job experience'
+  form={SingleJobForm}
+  moreComponent={myButton}
+  moreComponentProps={{ variant: 'light', size='small' }}
+  moreLabel='Add another job'
+/>
