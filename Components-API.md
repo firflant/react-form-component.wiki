@@ -61,7 +61,7 @@ A list of checkboxes, where user can pick many options.
 |--------------|------------|--------------------------------------------------|
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
-| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
 | initialHelp  | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
@@ -73,11 +73,13 @@ A list of checkboxes, where user can pick many options.
 
 A list of selectable options, where each one is represented by an image and text.
 
+[View demo](https://codesandbox.io/s/6216wm1om3)
+
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
-| options      | *array*    | Avaliable options: `{ image, label, value }`     |
+| options      | *array*    | Available options: `{ image, label, value }`     |
 | initialValue | *array*    | Default value of a field.                        |
 | initialHelp  | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
@@ -87,11 +89,13 @@ A list of selectable options, where each one is represented by an image and text
 
 Widget for a single image upload. Displays current image as a thumbnail.
 
+[View demo](https://codesandbox.io/s/5wrp1q801x)
+
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | name         | *string*      | Field identifier unique for a form.           |
 | label        | *string*      | Field label.                                  |
-| placeholder  | *string*      | Replaces the word *image* in labels           |
+| placeholder  | *string*      | Replaces the word *image* on labels           |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
@@ -125,6 +129,8 @@ A standard input field. Can be one of following types: `text`, `email`,
 Makes possible to build a nested form structure. Put form into another form to
 create a multivalue field group.
 
+[View demo](https://codesandbox.io/s/438j7x33w9)
+
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
 | name               | *string*      | Field identifier unique for a form.     |
@@ -141,11 +147,13 @@ create a multivalue field group.
 
 A multiple select dropdown.
 
+[View demo](https://codesandbox.io/s/2pmvv14nqp)
+
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | name         | *string*      | Field identifier unique for a form.           |
 | label        | *string*      | Field label.                                  |
-| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| options      | *array*    | Available options: `{ label, value }` or `string`|
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
 | initialHelp  | *string*      | Text displayed under a field.                 |
@@ -159,11 +167,13 @@ A multiple select dropdown.
 
 A list of options, where user can pick only one.
 
+[View demo](https://codesandbox.io/s/jl21lkvl53)
+
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
-| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
 | initialHelp  | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
@@ -179,7 +189,7 @@ A select dropdown, where user can pick only one option.
 |--------------|------------|--------------------------------------------------|
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
-| options      | *array*    | Avaliable options: `{ label, value }` or `string`|
+| options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
 | initialHelp  | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
@@ -190,6 +200,8 @@ A select dropdown, where user can pick only one option.
 ### Slider
 
 A range input where user chooses a value by moving a dot on a trail.
+
+[View demo](https://codesandbox.io/s/o764r3mxxy)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -209,6 +221,8 @@ A range input where user chooses a value by moving a dot on a trail.
 A single switcher that can be a visual alternative for checkbox. Operates on a
 boolean value.
 
+[View demo](https://codesandbox.io/s/9oml9y962w)
+
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | name         | *string*      | Field identifier unique for a form.           |
@@ -223,6 +237,8 @@ boolean value.
 ### TextArea
 
 Multiple rows input for entering longer paragraphs of text.
+
+[View demo](https://codesandbox.io/s/rw5lm3nz5m)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -244,7 +260,9 @@ Multiple rows input for entering longer paragraphs of text.
 
 ### FormThemeProvider
 
-A wrapper to entire app that provides default theme context, that can be overridden with custom values. See [Theming](https://github.com/frontcraft/react-standalone-form/wiki/Theming).
+A wrapper to entire app that provides default theme context, that can be overridden with custom values. 
+
+See [Theming section](https://github.com/frontcraft/react-standalone-form/wiki/Theming).
 
 
 | Prop         | Type          | Description                                   |
@@ -254,6 +272,8 @@ A wrapper to entire app that provides default theme context, that can be overrid
 ### FormButton
 
 A button to submit current form state.
+
+[View demo](https://codesandbox.io/s/0x2p6zm37w)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
