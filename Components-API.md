@@ -80,7 +80,7 @@ A list of selectable options, where each one is represented by an image and text
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
 | options      | *array*    | Available options: `{ image, label, value }`     |
-| multiple     | *array*    | Allow selecting multiple values.                 |
+| multiple     | *bool*     | Allow selecting multiple values.                 |
 | initialValue | *array*    | Default value of a field.                        |
 | help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
