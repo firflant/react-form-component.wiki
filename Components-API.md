@@ -2,7 +2,7 @@
 * [Inputs](#Inputs)
   * [Checkbox](#Checkbox)
   * [Checkboxes](#Checkboxes)
-  * [Checkimages](#Checkimages)
+  * [ImageSelect](#ImageSelect)
   * [ImageUpload](#ImageUpload)
   * [Input](#Input)
   * [MultiFormInput](#MultiFormInput)
@@ -46,7 +46,7 @@ A single checkbox that operates on a boolean value.
 | label        | *string*      | Field label.                                  |
 | text         | *string*      | Text for checkbox.                            |
 | initialValue | *bool/string* | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | small        | *bool*        | Makes checkbox text smaller.                  |
 | disabled     | *bool*        | Displays a field as disabled.                 |
@@ -63,13 +63,13 @@ A list of checkboxes, where user can pick many options.
 | label        | *string*   | Field label.                                     |
 | options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
-| initialHelp  | *string*   | Text displayed under a field.                    |
+| help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
 | small        | *bool*     | Makes checkbox text smaller.                     |
 | inline       | *bool*     | Displays all options in one line.                |
 | disabled     | *bool*     | Displays a field as disabled.                    |
 
-### Checkimages
+### ImageSelect
 
 A list of selectable options, where each one is represented by an image and text.
 
@@ -80,8 +80,9 @@ A list of selectable options, where each one is represented by an image and text
 | name         | *string*   | Field identifier unique for a form.              |
 | label        | *string*   | Field label.                                     |
 | options      | *array*    | Available options: `{ image, label, value }`     |
+| multiple     | *array*    | Allow selecting multiple values.                 |
 | initialValue | *array*    | Default value of a field.                        |
-| initialHelp  | *string*   | Text displayed under a field.                    |
+| help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
 | disabled     | *bool*     | Displays a field as disabled.                    |
 
@@ -97,7 +98,7 @@ Widget for a single image upload. Displays current image as a thumbnail.
 | label        | *string*      | Field label.                                  |
 | placeholder  | *string*      | Replaces the word *image* on labels           |
 | initialValue | *array*       | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | disabled     | *bool*        | Displays a field as disabled.                 |
 
@@ -116,7 +117,7 @@ A standard input field. Can be one of following types: `text`, `email`,
 | type         | *string*      | One of types from above. `text` by default.   |
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | min          | *number*      | Minimum characters.                           |
 | addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
@@ -136,7 +137,7 @@ create a multivalue field group.
 | name               | *string*      | Field identifier unique for a form.     |
 | label              | *string*      | Field label.                            |
 | initialValue       | *array*       | Default value of a field.               |
-| initialHelp        | *string*      | Text displayed under a field.           |
+| help               | *string*      | Text displayed under a field.           |
 | form               | *elementType* | Another form component.                 |
 | moreLabel          | *string*      | Custom label for *add more* button.     |
 | moreComponent      | *elementType* | Custom component to be used as a button.|
@@ -156,7 +157,7 @@ A multiple select dropdown.
 | options      | *array*    | Available options: `{ label, value }` or `string`|
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | narrow       | *bool*        | Decreases input width                         |
@@ -175,7 +176,7 @@ A list of options, where user can pick only one.
 | label        | *string*   | Field label.                                     |
 | options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
-| initialHelp  | *string*   | Text displayed under a field.                    |
+| help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
 | small        | *bool*     | Makes radio text smaller.                        |
 | inline       | *bool*     | Displays all options in one line.                |
@@ -191,7 +192,7 @@ A select dropdown, where user can pick only one option.
 | label        | *string*   | Field label.                                     |
 | options      | *array*    | Available options: `{ label, value }` or `string`|
 | initialValue | *array*    | Default value of a field.                        |
-| initialHelp  | *string*   | Text displayed under a field.                    |
+| help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
 | small        | *bool*     | Makes radio text smaller.                        |
 | inline       | *bool*     | Displays all options in one line.                |
@@ -212,7 +213,7 @@ A range input where user chooses a value by moving a dot on a trail.
 | step         | *number*   | Interval between available values.               |
 | unit         | *string*   | Displayed unit.                                  |
 | initialValue | *array*    | Default value of a field.                        |
-| initialHelp  | *string*   | Text displayed under a field.                    |
+| help         | *string*   | Text displayed under a field.                    |
 | inlineLabel  | *bool*     | Move label from top to left.                     |
 | disabled     | *bool*     | Displays a field as disabled.                    |
 
@@ -229,7 +230,7 @@ boolean value.
 | label        | *string*      | Field label.                                  |
 | text         | *string*      | Text for a switch.                            |
 | initialValue | *bool/string* | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
 | small        | *bool*        | Makes switch text smaller.                    |
 | disabled     | *bool*        | Displays a field as disabled.                 |
@@ -247,7 +248,7 @@ Multiple rows input for entering longer paragraphs of text.
 | rows         | *number*      | Initial amount of rows.                       |
 | placeholder  | *string*      | Displayed when value is empty.                |
 | initialValue | *array*       | Default value of a field.                     |
-| initialHelp  | *string*      | Text displayed under a field.                 |
+| help         | *string*      | Text displayed under a field.                 |
 | addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | min          | *number*      | Minimum characters.                           |
 | inlineLabel  | *bool*        | Move label from top to left.                  |
@@ -289,4 +290,4 @@ whitespace.
 
 ### FormRow
 
-A wrapper to put few form items in one line.
+A wrapper to put few form items into one line.
