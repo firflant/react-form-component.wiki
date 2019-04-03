@@ -27,6 +27,7 @@ Usage of updater function must be following: `setValue(name, newValue, required)
 Here is a basic functional example of custom input.
 
 ```
+import React from 'react'
 import { withFormControl } from 'react-standalone-form'
 
 const MyCustomInput = ({
@@ -36,6 +37,7 @@ const MyCustomInput = ({
   setValue,
 }) =>
   <input
+    value={value}
     onChange={e => setValue(name, e.target.value, required)}
   />
 
