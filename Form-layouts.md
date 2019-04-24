@@ -14,4 +14,4 @@ Wrap `<FormButton>` and other action buttons into `<FormActions>` component to p
 
 ## Examples
 
-[![Edit Form layout example](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/14132o8483?fontsize=14)
+[![Edit live example](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/14132o8483?fontsize=14&hidenavigation=1&view=preview)
