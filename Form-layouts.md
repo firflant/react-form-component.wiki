@@ -11,3 +11,7 @@ To combine multiple fields into one row, put them into `<FormRow>` component. Wr
 ### Form action buttons group
 
 Wrap `<FormButton>` and other action buttons into `<FormActions>` component to position them accordingly and move them away from the fields above.
+
+## Examples
+
+[![Edit Form layout example](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/14132o8483?fontsize=14)
