@@ -19,6 +19,8 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     inlineLabelWidth: 130,
     borderRadius: 0,
     borderWidth: 1,
+    formRowGutter: 50,
+    formActionsDistance: 60,
     onlyBottomBorder: false,
   },
   colors: {
