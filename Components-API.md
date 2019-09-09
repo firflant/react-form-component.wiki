@@ -157,6 +157,7 @@ Allows to upload whole gallery of images.
 | label              | *string*      | Field label.                            |
 | initialValue       | *array*       | Default value of a field.               |
 | help               | *string*      | Text displayed under a field.           |
+| columns            | *number*      | Maximum amount of columns in grid.      |
 
 ### MultiSelect
 
