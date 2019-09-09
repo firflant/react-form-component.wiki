@@ -6,6 +6,7 @@
   * [ImageUpload](#ImageUpload)
   * [Input](#Input)
   * [MultiFormInput](#MultiFormInput)
+  * [MultiImageUpload](#MultiImageUpload)
   * [MultiSelect](#MultiSelect)
   * [Radio](#Radio)
   * [Select](#Select)
@@ -143,6 +144,19 @@ create a multivalue field group.
 | moreComponent      | *elementType* | Custom component to be used as a button.|
 | moreComponentProps | *object*      | Props for custom component.             |
 | inlineLabel        | *bool*        | Move label from top to left.            |
+
+### MultiImageUpload
+
+Allows to upload whole gallery of images.
+
+[View demo](https://codesandbox.io/s/multiimageupload-so6kt)
+
+| Prop               | Type          | Description                             |
+|--------------------|---------------|-----------------------------------------|
+| name               | *string*      | Field identifier unique for a form.     |
+| label              | *string*      | Field label.                            |
+| initialValue       | *array*       | Default value of a field.               |
+| help               | *string*      | Text displayed under a field.           |
 
 ### MultiSelect
 
