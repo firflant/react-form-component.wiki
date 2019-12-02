@@ -44,7 +44,7 @@ const MyCustomInput = ({
 export default withFormControl(MyCustomInput)
 ```
 
-For more examples, [check out a code of built-in inputs](https://github.com/frontcraft/react-standalone-form/tree/master/src/inputs).
+For more examples, [check out a code of built-in inputs](https://github.com/frontcraft/react-standalone-form/tree/master/src/default).
 
 ### While creating custom inputs, it is good to keep a following rules in mind:
 
