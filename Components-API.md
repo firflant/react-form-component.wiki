@@ -18,6 +18,7 @@
   * [FormButton](#FormButton)
   * [FormActions](#FormActions)
   * [FormRow](#FormRow)
+  * [Combine](#Combine)
 
 
 ## Form
@@ -306,3 +307,7 @@ whitespace.
 ### FormRow
 
 A wrapper to put few form items into one line.
+
+### Combine
+
+Combines multiple inputs and eg. a button into condensed composition.
