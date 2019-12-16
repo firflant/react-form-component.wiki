@@ -24,6 +24,8 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     formRowGutter: 50,
     formActionsDistance: 60,
     onlyBottomBorder: false,
+    moveAddonToLeft: false,
+    addonSpacing: 10,
   },
   colors: {
     accent: '#1fc59c',
@@ -38,6 +40,7 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
   },
   typography: {
     inputFontSize: 16,
+    inputFontWeight: 'normal',
     labelFontSize: 14,
     labelFontWeight: 'normal',
     helpFontSize: 12,
