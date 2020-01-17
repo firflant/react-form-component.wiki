@@ -32,6 +32,7 @@ components outside of it.
 | required         | *array*       | Names of fields that should be required.   |
 | allRequired      | *bool*        | Sets all fields as required.               |
 | callbackOnChange | *function*    | Submits a form on each change.             |
+| isMultiFormInput | *bool*        | Dedicated prop for the MultiFormInput.     |
 
 
 ## Inputs
