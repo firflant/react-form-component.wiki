@@ -42,14 +42,15 @@ Inputs into a Form to let them work.
 
 These props are available for all inputs.
 
-| Prop         | Type          | Description                                   |
-|--------------|---------------|-----------------------------------------------|
-| name         | *string*      | Field identifier unique for a form.           |
-| label        | *string*      | Field label.                                  |
-| initialValue | *bool/string* | Default value of a field.                     |
-| help         | *string*      | Text displayed under a field.                 |
-| inlineLabel  | *bool*        | Move label from top to left.                  |
-| disabled     | *bool*        | Makes field unclickable and faded out.        |
+| Prop           | Type          | Description                                  |
+|----------------|---------------|----------------------------------------------|
+| name           | *string*      | Field identifier unique for a form.          |
+| label          | *string*      | Field label.                                 |
+| initialValue   | *bool/string* | Default value of a field.                    |
+| help           | *string*      | Text displayed under a field.                |
+| noBottomGutter | *bool*        | Disables the bottom margin.                  |
+| inlineLabel    | *bool*        | Move label from top to left.                 |
+| disabled       | *bool*        | Makes field unclickable and faded out.       |
 
 
 ### Checkbox
