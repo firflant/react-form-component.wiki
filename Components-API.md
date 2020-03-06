@@ -122,6 +122,7 @@ A standard input field. Can be one of following types: `text`, `email`,
 | type         | *string*      | One of types from above. `text` by default.   |
 | placeholder  | *string*      | Displayed when value is empty.                |
 | min          | *number*      | Minimum characters.                           |
+| accept       | *string*      | Limit allowed file mime types for file input. |
 | addon        | *node*        | Decorates a field with a symbol, unit etc.    |
 | narrow       | *bool*        | Decreases input width                         |
 | large        | *bool*        | Increases input height                        |
