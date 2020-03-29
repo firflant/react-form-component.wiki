@@ -27,13 +27,13 @@
 Initiates a form context and stores the whole form state. You must wrap all
 Inputs into a Form to let them work.
 
-| Prop             | Type          | Description                                |
-|------------------|---------------|--------------------------------------------|
-| fields           | *array*       | Names of all fields prescribed for a form. |
-| required         | *array*       | Names of fields that should be required.   |
-| allRequired      | *bool*        | Sets all fields as required.               |
-| callbackOnChange | *function*    | Submits a form on each change.             |
-| isMultiFormInput | *bool*        | Dedicated prop for the MultiFormInput.     |
+| Prop                 | Type       | Description                                |
+|----------------------|------------|--------------------------------------------|
+| fields               | *array*    | Names of all fields prescribed for a form. |
+| required             | *array*    | Names of fields that should be required.   |
+| allRequired          | *bool*     | Sets all fields as required.               |
+| onChange             | *function* | Function to run on each fields change.     |
+| runOnChangeInitially | *bool*     | Dedicated prop for the MultiFormInput.     |
 
 
 ## Inputs
@@ -277,9 +277,10 @@ A wrapper to entire app that provides default theme context, that can be overrid
 See [Theming section](https://github.com/frontcraft/react-standalone-form/wiki/Theming).
 
 
-| Prop         | Type          | Description                                   |
-|--------------|---------------|-----------------------------------------------|
-| theme        | *object*      | Overrides for default theme                   |
+| Prop             | Type      | Description                                   |
+|------------------|-----------|-----------------------------------------------|
+| theme            | *object*  | Overrides for default theme.                  |
+| noToastContainer | *bool*    | Disables built in toast notification system.  |
 
 ### FormButton
 
