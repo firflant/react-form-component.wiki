@@ -50,3 +50,38 @@ For more examples, [check out a code of built-in inputs](https://github.com/fron
 
 * Make sure that yours component returns a single DOM element. Do not wrap it into `React.Fragment`. It may cause layout issues.
 * If you want to use styling of a standard text input, add `form-input` class to an input.
+
+## Custom validation rules
+
+While building custom inputs, you may also want to create a custom validation rule. New validation rules can be defined with help of `customValidationFunction`, which is a part of theme configuration object.  
+
+Let's consider an example with custom text input for entering geo coordinates. Input should check whether entered content is a valid coordinates format with a help of [coord-parser](https://www.npmjs.com/package/coord-parser) plugin. The parser function is being imported here by a following statement: `import parse from 'coord-parser'`
+
+### How to declare the custom validation rules?
+
+In a place where you define the [theme object](https://github.com/frontcraft/react-standalone-form/wiki/Theming) , which is given as a prop of [FormThemeProvider](https://github.com/frontcraft/react-standalone-form/wiki/Components-API#FormThemeProvider), add a customValidationFunction property, which should be a function that gets two arguments: a `value` - which is a value from an input and a `type` - which is an identifier for a rule that gives possibility to define as many rules as necessary. A content of this function should be a *switch* statement that operates on `type` argument and returns *false* when validation is successful or a `string` with a content of error message when validation is unsuccessful.
+
+```
+customValidationFunction: (value, type) => {
+  switch (type) {
+    case 'coordinates':
+      // Rule for coordinates input:
+      try {
+        parse(value)
+        return false
+      } catch (err) {
+        return 'Incorrect coordinates format.'
+      }
+
+    default:
+      return false
+  }
+},
+```
+
+### How to use the custom validation rules:
+
+In a place, where you use the `setValue` function in your custom input (please refer to [Creating custom inputs](https://github.com/frontcraft/react-standalone-form/wiki/Advanced-usage#creating-custom-inputs) for more details), put `{ type: 'coordinates' }` as an optional, fourth argument:
+```
+setValue(name, value, required, { type: 'coordinates' })
+```
