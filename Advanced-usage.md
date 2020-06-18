@@ -1,6 +1,6 @@
 ## Handling asynchronous API calls
 
-It is highly recommended to add _loading_ prop to a submit button. It blocks users from triggering parallel requests and shows them graphical information that something is happening.
+It is highly recommended to add _loading_ prop to a submit button. It blocks users against triggering parallel requests and gives the visual output about the idle state.
 
 To see a correct implementation of API call, check out this [registration form example](https://codesandbox.io/s/w27zrp9py8).
 
