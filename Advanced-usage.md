@@ -85,3 +85,13 @@ In a place, where you use the `setValue` function in your custom input (please r
 ```
 setValue(name, value, required, { type: 'coordinates' })
 ```
+
+## Customizing notifications.
+
+By default, **react-standalone-form** uses [react-toastify](https://www.npmjs.com/package/react-toastify) package to display the error messages. You can customize its behavior with a `toastContainerProps` property of a theme. This property can take all options mentioned in **react-toastify** documentation. See [theme object](https://github.com/frontcraft/react-standalone-form/wiki/Theming) for example.
+
+Optionally, you can replace the *react-toastify* with any other notification plugin. Let's say you want to use the [notistack](https://www.npmjs.com/package/notistack) instead. Import it (`import { useSnackbar } from 'notistack'), then set it as a `errorNotificationFunc` property of theme configuration object in a following way:
+```
+errorNotificationFunc: message => enqueueSnackbar(message, { variant: 'error' }),
+```
+`errorNotificationFunc` is a function that gets one argument - a content of a message.
