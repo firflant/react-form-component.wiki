@@ -62,6 +62,10 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     postCodeInvalid: 'This is not a valid postal code.',
     jsonInvalid: 'Enter a valid JSON.',
   },
+  toastContainerProps: {
+    hideProgressBar: true,
+    autoClose: 5000,
+  },
   errorNotificationFunc: message => toast.error(message),
   customValidationFunction: (value, type) => false,
 }
