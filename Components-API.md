@@ -300,14 +300,20 @@ A button to submit current form state.
 A wrapper for form action buttons that puts them in one line and set additional
 whitespace.
 
+| Prop         | Type          | Description                                   |
+|--------------|---------------|-----------------------------------------------|
+| align        | *string*      | Justify element to `left` or `right`.         |
+
 ### FormRow
 
 A wrapper to put multiple form items into one line. By default, for the purpose
-ofbetter RWD experience, it keeps a column layout for mobile devices.
+of better RWD experience, it keeps a column layout for mobile devices.
 
-| Prop         | Type          | Description                                   |
-|--------------|---------------|-----------------------------------------------|
-| mobile       | *bool*        | Keep row layout also for mobile devices.      |
+| Prop           | Type        | Description                                   |
+|----------------|-------------|-----------------------------------------------|
+| mobile         | *bool*      | Keeps row layout also for mobile devices.     |
+| noBottomGutter | *bool*      | Disables bottom margin.                       |
+| className      | *string*    | Allows to set additional classes.             |
 
 
 ### Combine
