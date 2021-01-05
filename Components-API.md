@@ -288,12 +288,13 @@ A button to submit current form state.
 
 [View demo](https://codesandbox.io/s/0x2p6zm37w)
 
-| Prop         | Type          | Description                                   |
-|--------------|---------------|-----------------------------------------------|
-| callback     | *string*      | Callback function to submit a form            |
-| component    | *elementType* | Custom component to be used as a button.      |
-| loading      | *bool*        | Puts button into loading state.               |
-| reset        | *bool*        | Resets all form values after submit.          |
+| Prop                 | Type          | Description                                         |
+|----------------------|---------------|-----------------------------------------------------|
+| callback             | *string*      | Callback function to submit a form                  |
+| component            | *elementType* | Custom component to be used as a button.            |
+| loading              | *bool*        | Puts button into loading state.                     |
+| reset                | *bool*        | Resets all form values after submit.                |
+| suppressErrorMessage | *bool*        | Prevents showing error message when form is invalid.|
 
 ### FormActions
 
