@@ -139,9 +139,9 @@ create a multivalue field group.
 
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
-| form               | *elementType* | Another form component.                 |
+| form               | *node*        | Another form component.                 |
 | moreLabel          | *string*      | Custom label for *add more* button.     |
-| moreComponent      | *elementType* | Custom component to be used as a button.|
+| moreComponent      | *node*        | Custom component to be used as a button.|
 | moreComponentProps | *object*      | Props for custom component.             |
 
 > Inherits [common input props](#common-input-props).
@@ -290,8 +290,8 @@ A button to submit current form state.
 
 | Prop                 | Type          | Description                                         |
 |----------------------|---------------|-----------------------------------------------------|
-| callback             | *string*      | Callback function to submit a form                  |
-| component            | *elementType* | Custom component to be used as a button.            |
+| onClick              | *function*    | Callback function to submit a form                  |
+| component            | *node*        | Custom component to be used as a button.            |
 | loading              | *bool*        | Puts button into loading state.                     |
 | reset                | *bool*        | Resets all form values after submit.                |
 | suppressErrorMessage | *bool*        | Prevents showing error message when form is invalid.|
