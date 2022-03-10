@@ -1,7 +1,7 @@
-Pull requests are welcome! The best way to develop a cloned react-standalone-form repo before commiting any change is to import and use it on a local react project. It can be done with help of yarn link functionality. All peer dependencies must be linked:
+Pull requests are welcome! The best way to develop a cloned react-form-component repo before committing any change is to import and use it on a local react project. It can be done with help of yarn link functionality. All peer dependencies must be linked:
 
 ```
-cd YOUR_CLONNED_REACT-STANDALONE-FORM_FORK
+cd YOUR_CLONNED_REACT-FORM-COMPONENT_FORK
 yarn link
 yarn install
 cd node_modules/react
@@ -10,7 +10,7 @@ cd ../react-dom
 yarn link
 
 cd YOUR_REACT_PROJECT
-yarn link react-standalone-form
+yarn link react-form-component
 yarn link react
 yarn link react-dom
 ```
