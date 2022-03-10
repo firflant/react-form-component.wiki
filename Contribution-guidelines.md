@@ -16,3 +16,5 @@ yarn link react-dom
 ```
 
 To apply changes introduced in a source core, run `yarn build`.
+
+Make sure you use the version of Node mentioned in `.nvmrc` file.
