@@ -3,13 +3,14 @@
 React-standalone-form has its own default theme provided by `FormThemeProvider`. You must wrap your entire app, or at least part where you plan to use forms to let them work. Any parameter in a theme can be overridden by a custom value. Check _Default theme structure_ to see available parameters. To customize your own theme, pass an  object to `theme` prop like on example.
 
 #### Example. Change primary color and input height:
-```
+
+```jsx
 <FormThemeProvider theme={{ colors: { accent: 'blue' }, sizes: { inputHeight: 30 } }}>
 ```
 
 ### Default theme structure
 
-```
+```js
 {
   sizes: {
     inputHeight: 40,
@@ -20,13 +21,14 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     narrowInputWidth: 140,
     inlineLabelWidth: 130,
     borderRadius: 0,
-    borderWidth: 1,
-    formRowGutter: 50,
+    borderWidth: 2,
+    rowGutter: 50,
     formActionsDistance: 60,
     onlyBottomBorder: false,
-    moveAddonToLeft: false,
-    addonSpacing: 10,
+    largeInputExtraHeight: 10,
+    prefixExtraSpacing: 20,
   },
+
   colors: {
     accent: '#1fc59c',
     inputText: '#3d4348',
@@ -39,6 +41,7 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     success: '#00a651',
     error: '#e50038',
   },
+
   typography: {
     inputFontSize: 16,
     inputFontWeight: 'normal',
@@ -46,15 +49,17 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     labelFontWeight: 'normal',
     helpFontSize: 12,
   },
+
   breakpoints: {
     xs: 0,
     sm: '768px',
     md: '1000px',
     lg: '1400px',
   },
+
   textLabels: {
     formInvalid: 'Form contains errors. Check all fields.',
-    requiredField: 'This field is required.',
+    mandatoryField: 'This field is mandatory.',
     minChars: 'This field should have at least :length: characters.',
     passwordInvalid: 'Password should be at least 6 characters long.',
     emailInvalid: 'This is not a valid email address.',
@@ -63,10 +68,12 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     postCodeInvalid: 'This is not a valid postal code.',
     jsonInvalid: 'Enter a valid JSON.',
   },
+
   toastContainerProps: {
     hideProgressBar: true,
     autoClose: 5000,
   },
+
   errorNotificationFunc: message => toast.error(message),
   customValidationFunction: (value, type) => false,
 }
@@ -83,40 +90,42 @@ There are two components in react-standalone-form where button element is used. 
 
 If you want to use equivalent of following example as a submit button
 
-```
+```jsx
 <MyButton variant='primary' size='large'>Submit</MyButton>
 ```
 
 the code will go like this:
 
-```
+```jsx
 <FormButton
   component={MyButton}
   variant='primary'
   size='large'
-  callback={fields => console.log(fields)}
+  onClick={fields => console.log(fields)}
 >Submit</FormButton>
 ```
 You can pass here any props that are required to style MyButton correctly.
 
-### Custom "Add more" button in MultiFormInput
+### Custom "Add more" button in Formgroup
 
-Similar approach is introduced for "Add more" button in `MultiFormInput`, but you need to use different method to pass props and button label.
+Similar approach is introduced for "Add more" button in `Formgroup`, but you need to use different method to pass props and button label.
 
 The equivalent of
 
-```
+```jsx
 <MyButton variant='light' size='small'>Add another job</MyButton>
 ```
 
 will work as this: 
 
-```
-<MultiFormInput
+```jsx
+<FormGroup
   name='career'
   label='My job experience'
-  form={SingleJobForm}
+  fields={['job', 'startDate', 'endDate', 'description']}
   moreComponent={myButton}
   moreComponentProps={{ variant: 'light', size='small' }}
   moreLabel='Add another job'
-/>
+>
+...
+```
