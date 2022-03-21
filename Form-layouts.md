@@ -2,7 +2,7 @@ _React-standalone-form_ provides some features to compose a form into various la
 
 ### Inline label
 
-By default, field label is displayed above the field. You can move it to left by adding the `inlineLabel` prop to a particular field. Inline label will always have the same width, which is configurable in a [theme](https://github.com/frontcraft/react-standalone-form/wiki/Theming#theme-configuration).
+By default, field label is displayed above the field. You can move it to left by adding the `inlineLabel` prop to a particular field. Inline label will always have the same width, which is configurable in a [theme](https://github.com/firflant/react-form-component/wiki/Theming#theme-configuration).
 
 ### Fields in one row
 
