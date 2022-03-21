@@ -139,7 +139,7 @@ A standard input field. Can be one of following types: `text`, `email`,
 Makes possible to build a nested form structure. Put form into another form to
 create a multivalue field group.
 
-[Example](https://codesandbox.io/s/rfc-fieldgroup-1tig2u?file=/src/index.js)
+[Example](https://codesandbox.io/s/rfc-fieldgroup-1tig2u)
 
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
@@ -307,6 +307,8 @@ A button to submit current form state.
 A wrapper for form action buttons that puts them in one line and set additional
 whitespace.
 
+[Example](https://codesandbox.io/s/rfc-formbutton-tlhndx)
+
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | align        | *string*      | Justify element to `left` or `right`.         |
@@ -315,6 +317,8 @@ whitespace.
 
 A wrapper to put multiple form items into one line. By default, for the purpose
 of better RWD experience, it keeps a column layout for mobile devices.
+
+[Example](https://codesandbox.io/s/rfc-fieldgroup-1tig2u)
 
 | Prop           | Type        | Description                                   |
 |----------------|-------------|-----------------------------------------------|
@@ -327,3 +331,5 @@ of better RWD experience, it keeps a column layout for mobile devices.
 
 Combines multiple inputs and eg. button into a condensed composition. A good
 example of usage is a subscribe box or a search input.
+
+[Example](https://codesandbox.io/s/rfc-compound-3y57w3)
