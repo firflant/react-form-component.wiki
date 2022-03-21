@@ -216,7 +216,7 @@ A select dropdown, where user can pick only one option.
 
 A range input where user chooses a value by moving a dot on a trail.
 
-[Example](https://codesandbox.io/s/o764r3mxxy)
+[Example](https://codesandbox.io/s/rfc-slider-j6nyjj)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -233,7 +233,7 @@ A range input where user chooses a value by moving a dot on a trail.
 A single switcher that can be a visual alternative for checkbox. Operates on a
 boolean value.
 
-[Example](https://codesandbox.io/s/9oml9y962w)
+[Example](https://codesandbox.io/s/rfc-switch-hhwo9k)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -247,7 +247,7 @@ boolean value.
 
 A list of switches, where user can pick many options.
 
-[Example](https://codesandbox.io/s/9oml9y962w)
+[Example](https://codesandbox.io/s/rfc-switch-hhwo9k)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -261,13 +261,13 @@ A list of switches, where user can pick many options.
 
 Multiple rows input for entering longer paragraphs of text.
 
-[Example](https://codesandbox.io/s/rw5lm3nz5m)
+[Example](https://codesandbox.io/s/rfc-textarea-w1exh9)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
 | rows         | *number*      | Initial amount of rows.                       |
 | placeholder  | *string*      | Displayed when value is empty.                |
-| addon        | *node*        | Decorates a field with a symbol, unit etc.    |
+| prefix       | *node*        | Decorates a field with a symbol, unit etc.    |
 | min          | *number*      | Minimum characters.                           |
 | narrow       | *bool*        | Decreases input width                         |
 | large        | *bool*        | Increases input height                        |
@@ -293,12 +293,11 @@ See [Theming section](https://github.com/frontcraft/react-standalone-form/wiki/T
 
 A button to submit current form state.
 
-[Example](https://codesandbox.io/s/0x2p6zm37w)
+[Example](https://codesandbox.io/s/rfc-formbutton-tlhndx)
 
 | Prop                 | Type          | Description                                         |
 |----------------------|---------------|-----------------------------------------------------|
 | onClick              | *function*    | Callback function to submit a form                  |
-| component            | *node*        | Custom component to be used as a button.            |
 | loading              | *bool*        | Puts button into loading state.                     |
 | reset                | *bool*        | Resets all form values after submit.                |
 | suppressErrorMessage | *bool*        | Prevents showing error message when form is invalid.|
@@ -312,7 +311,7 @@ whitespace.
 |--------------|---------------|-----------------------------------------------|
 | align        | *string*      | Justify element to `left` or `right`.         |
 
-### FormRow
+### Row
 
 A wrapper to put multiple form items into one line. By default, for the purpose
 of better RWD experience, it keeps a column layout for mobile devices.
