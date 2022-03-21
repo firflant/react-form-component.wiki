@@ -144,9 +144,9 @@ create a multivalue field group.
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
 | fields             | *array*       | Names of inputs in a group.             |
-| moreLabel          | *string*      | Custom label for *add more* button.     |
 | moreComponent      | *node*        | Replace the default more button.        |
 | moreComponentProps | *object*      | Props for custom more button component. |
+| customMoreLabel    | *string*      | Custom label for *add more* button.     |
 | deleteIcon         | *node*        | Replace the default delete icon.        |
 
 > Inherits [common input props](#common-input-props).
