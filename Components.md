@@ -61,7 +61,7 @@ These props are available for all inputs.
 
 A single checkbox that operates on a boolean value.
 
-[Example](https://codesandbox.io/s/lllynl7kyq)
+[Example](https://codesandbox.io/s/rfc-checkboxes-rnbcuo)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -75,7 +75,7 @@ A single checkbox that operates on a boolean value.
 
 A list of checkboxes, where user can pick many options.
 
-[Example](https://codesandbox.io/s/lllynl7kyq)
+[Example](https://codesandbox.io/s/rfc-checkboxes-rnbcuo)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -90,7 +90,7 @@ A list of checkboxes, where user can pick many options.
 
 A list of selectable options, where each one is represented by an image and text.
 
-[Example](https://codesandbox.io/s/6216wm1om3)
+[Example](https://codesandbox.io/s/rfc-imageselect-ju7uv1)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -104,7 +104,7 @@ A list of selectable options, where each one is represented by an image and text
 
 Widget for a single image upload. Displays current image as a thumbnail.
 
-[Example](https://codesandbox.io/s/5wrp1q801x)
+[Example](https://codesandbox.io/s/rfc-imageupload-cz3w4y)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -119,7 +119,7 @@ A standard input field. Can be one of following types: `text`, `email`,
 `password`, `url`, `tel`, `number`, `search`, `file`, `date`, `datetime-local`,
 `month`, `week`, `time`, `postcode`.
 
-[Example](https://codesandbox.io/s/y7qpq8rj4v)
+[Example](https://codesandbox.io/s/rfc-input-niuud7)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -139,7 +139,7 @@ A standard input field. Can be one of following types: `text`, `email`,
 Makes possible to build a nested form structure. Put form into another form to
 create a multivalue field group.
 
-[Example](https://codesandbox.io/s/438j7x33w9)
+[Example](https://codesandbox.io/s/rfc-fieldgroup-1tig2u?file=/src/index.js)
 
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
@@ -156,7 +156,7 @@ create a multivalue field group.
 
 Allows to upload whole gallery of images.
 
-[Example](https://codesandbox.io/s/multiimageupload-so6kt)
+[Example](https://codesandbox.io/s/rsf-multiimageupload-yp40oi)
 
 | Prop               | Type          | Description                             |
 |--------------------|---------------|-----------------------------------------|
@@ -169,7 +169,7 @@ Allows to upload whole gallery of images.
 
 A multiple select dropdown.
 
-[Example](https://codesandbox.io/s/2pmvv14nqp)
+[Example](https://codesandbox.io/s/rsf-multiselect-sw305r)
 
 | Prop         | Type          | Description                                   |
 |--------------|---------------|-----------------------------------------------|
@@ -186,7 +186,7 @@ A multiple select dropdown.
 
 A list of options, where user can pick only one.
 
-[Example](https://codesandbox.io/s/jl21lkvl53)
+[Example](https://codesandbox.io/s/rsf-radio-0x2pfc)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
@@ -200,6 +200,8 @@ A list of options, where user can pick only one.
 ### Select
 
 A select dropdown, where user can pick only one option.
+
+[Example](https://codesandbox.io/s/rsf-select-0udip3?file=/src/index.js)
 
 | Prop         | Type       | Description                                      |
 |--------------|------------|--------------------------------------------------|
