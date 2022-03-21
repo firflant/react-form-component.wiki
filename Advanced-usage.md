@@ -2,7 +2,7 @@
 
 It is highly recommended to add _loading_ prop to a submit button. It blocks users against triggering parallel requests and gives the visual output about the idle state.
 
-To see a correct implementation of API call, check out this [registration form example](https://codesandbox.io/s/w27zrp9py8).
+To see a correct implementation of API call, check out this [registration form example](https://codesandbox.io/s/rfc-async-form-submit-t61n9y?file=/src/index.js).
 
 ## Creating custom inputs
 
@@ -33,12 +33,12 @@ import { withFormControl } from 'react-form-component'
 const MyCustomInput = ({
   name,
   value,
-  required,
+  mandatory,
   setValue,
 }) =>
   <input
     value={value}
-    onChange={e => setValue(name, e.target.value, required)}
+    onChange={e => setValue(name, e.target.value, mandatory)}
   />
 
 export default withFormControl(MyCustomInput)
