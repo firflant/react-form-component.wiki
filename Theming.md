@@ -58,7 +58,7 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
   },
 
   textLabels: {
-    formInvalid: 'Form contains errors. Check all fields.',
+    formInvalid: 'The form is not filled correctly.',
     mandatoryField: 'This field is mandatory.',
     minChars: 'This field should have at least :length: characters.',
     passwordInvalid: 'Password should be at least 6 characters long.',
@@ -66,7 +66,7 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
     urlInvalid: 'This is not a valid URL.',
     phoneInvalid: 'This is not a valid phone number.',
     postCodeInvalid: 'This is not a valid postal code.',
-    jsonInvalid: 'Enter a valid JSON.',
+    addMore: 'Add more',
   },
 
   toastContainerProps: {
@@ -79,53 +79,52 @@ React-standalone-form has its own default theme provided by `FormThemeProvider`.
 }
 ```
 
-## Custom component as a button
+## Custom component as a form button
 
-Common elements in forms are buttons. This package focuses on forms, but provides you a default styled button that corresponds to global theme. However, you may like to use your own `Button` component that appears in other places of the app.
+On most projects it is highly possible that you prefer to use own Button component for forms. The same that is also used in all other places of the app, beside forms.
 
-There are two components in react-standalone-form where button element is used. Let's discuss them on examples below. 
-
-
-### Custom submit button
-
-If you want to use equivalent of following example as a submit button
+Let's assume you created your own button component that can be used in a following way:
 
 ```jsx
-<MyButton variant='primary' size='large'>Submit</MyButton>
+<Button onClick={() => console.log('Click!')>Submit</Button>
 ```
 
-the code will go like this:
+To use it as a reusable form button, the best practice is to create a separate component, similar to [default one](https://github.com/firflant/react-form-component/blob/master/src/default/FormButton.tsx), that utilizes the `useSubmit()` hook.
 
 ```jsx
-<FormButton
-  component={MyButton}
-  variant='primary'
-  size='large'
-  onClick={fields => console.log(fields)}
->Submit</FormButton>
+import { useSubmit } from 'react-form-component'
+import Button from './Button'
+
+const FormButton = ({
+  onClick,
+  reset,
+  loading,
+  suppressErrorMessage,
+  children,
+  ...otherProps
+}) => {
+  const submit = useSubmit(suppressErrorMessage)
+  return (
+    <Button
+      onClick={e => submit && submit(e, onClick, reset)}
+      {...otherProps}
+    >{children}</Button>
+  )
+}
 ```
-You can pass here any props that are required to style MyButton correctly.
 
 ### Custom "Add more" button in Formgroup
 
-Similar approach is introduced for "Add more" button in `Formgroup`, but you need to use different method to pass props and button label.
+Another place of react-form-component where button is used, is Formgroup input. Own button can be used as an "Add more" button in a following manner:
 
-The equivalent of
-
-```jsx
-<MyButton variant='light' size='small'>Add another job</MyButton>
-```
-
-will work as this: 
 
 ```jsx
-<FormGroup
+<Formgroup
   name='career'
   label='My job experience'
   fields={['job', 'startDate', 'endDate', 'description']}
-  moreComponent={myButton}
-  moreComponentProps={{ variant: 'light', size='small' }}
-  moreLabel='Add another job'
+  moreComponent={Button}
+  moreComponentProps={{ variant: 'light', size='small' }} // example Button props.
 >
 ...
 ```
